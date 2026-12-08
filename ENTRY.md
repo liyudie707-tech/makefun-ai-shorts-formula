@@ -39,6 +39,7 @@ Rules that hold the curve:
 - **A re-hook every 8–9 seconds**, always a new concrete fact, never a recap.
 - **Pattern interrupt at ~50%:** one hard cut to a full-screen graphic (the log, the graph) breaks the visual rhythm so the eye re-engages.
 - **No dead air:** cuts every 1.5–3s; any shot longer than 3s must contain motion or a zoom.
+- **First frame doubles as the cover:** frame 1 is also the thumbnail; if it would not stop a scroll as a still image, reshoot the end-state before anything else.
 - **The ending pays the loop off in full.** Retention tricks that don't pay off train viewers to leave earlier next time. The *next* loop is opened only in the final line, as a question the next Short answers — that is the series engine, not a cliffhanger cheat.
 
 ## Tool Chain & Exact Settings
